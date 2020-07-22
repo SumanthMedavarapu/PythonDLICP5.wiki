@@ -7,11 +7,6 @@ solution
 ->here we preprocessed by lowering and removing other chars except ^[A-Za-z0-9]., then we used tokenizer and converted to sequences, then used label encoder to convert into categorical values
 
 -> now we are fitting the data and checking the accuracy we got 0.6656 , and then saving the model
--> 
-
-
-
-
 
 ![](https://github.com/SumanthMedavarapu/PythonDLICP5/blob/master/output/1.JPG)
 
