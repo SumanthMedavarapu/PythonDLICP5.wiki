@@ -1,5 +1,5 @@
 
-**1.Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)**
+**Problem-1.Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)**
 -----------------------
 solution
 ->here we imported keras libraries , and used recurrent neural network.It is good for sequence of data , which uses less tensor operations with good computation.whereas **LSTM**, and **Gru** are good for long sequence of text because it uses gates . RNN is having long term memory loss if data is huge .in RNN,  we will give one word as input and get some encoded integer output.it should remember that word while we pass next word as input to RNN.
