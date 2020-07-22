@@ -37,6 +37,6 @@ Problem-3: **Apply the code on spam data set available in the source code (text 
 
 Solution:
 
--> in this task, we have taken spam dataset and done the same task as 1 , we got accuracy score as      . we can see the screenshot below 
+-> in this task, we have taken spam dataset and done the same task as 1 , we got accuracy score as 0.98      . we can see the screenshot below 
 
 ![](https://github.com/SumanthMedavarapu/PythonDLICP5/blob/master/output/5.JPG)
